@@ -23,7 +23,7 @@
     "setup:githooks": "git config core.hooksPath .githooks"
   },
   "dependencies": {
-    "next": "16.4.6",
+    "next": "16.5.1",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "zod": "^4.6.7"
